@@ -1,0 +1,16 @@
+module.exports.authService = require('./auth.service');
+module.exports.pricingService = require('./pricing.service');
+module.exports.factoryService = require('./factory.service');
+module.exports.articalService = require('./article.service');
+module.exports.customerService = require('./customer.service');
+module.exports.productService = require('./product.service')
+module.exports.productionService = require('./production.service')
+module.exports.stockService = require('./stock.service')
+module.exports.orderService = require('./salesOrder.service');
+module.exports.inventoryService = require('./inventory.service')
+module.exports.announcementService = require('./announcement.service')
+module.exports.accountSectionService  = require('./accountSection.service')
+module.exports.schemesService  = require('./Schemes.service')
+module.exports.ReportandDashbordService  = require('./ReportandDashbord.service')
+module.exports.LogService  = require('./log.servic')
+module.exports.AdminAuthService = require('./AdminAuth.service')

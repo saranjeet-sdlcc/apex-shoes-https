@@ -1,0 +1,17 @@
+module.exports.authController = require('./auth.controller');
+module.exports.pricingController= require('./auth.controller');
+module.exports.factoryController = require('./factory.controller')
+module.exports.articalController = require('./artical.controller')
+module.exports.customerController = require('./customer.controller')
+module.exports.productController = require('./product.controller')
+module.exports.productionController = require('./production.controller')
+module.exports.stockController = require('./stock.controller')
+module.exports.salesOrderController = require('./salesOrder.controller');
+module.exports.inventoryController = require('./inventory.controller');
+module.exports.announcementController = require('./announcement.controller');
+module.exports.accountSectionController = require('./accountSection.controller');
+module.exports.schemesController = require('./schemes.controller');
+module.exports.ReportAndDashbordController = require('./ReportandDashbord.controller');
+module.exports.LogController = require('./log.controller');
+module.exports.Profile = require('./profile.controller');
+module.exports.AdminAuthService = require('./AdminAuth.controller');
